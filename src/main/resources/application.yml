@@ -1,0 +1,9 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:088b50c1-139b-4f12-ba2c-371a140817a8
+  h2:
+    console:
+      enabled: true
+server:
+  port: 8089
+
