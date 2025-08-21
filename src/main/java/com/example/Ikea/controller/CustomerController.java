@@ -43,7 +43,6 @@ public class CustomerController {
             return ResponseEntity.status(HttpStatus.INTERNAL_SERVER_ERROR).build();
         }
     }
-
     @PostMapping("/all")
     public ResponseEntity<List<Customer>> createCustomers(@RequestBody List<Customer> customers) {
         try {
